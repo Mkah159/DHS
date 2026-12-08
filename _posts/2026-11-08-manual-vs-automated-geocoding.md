@@ -1,12 +1,13 @@
 ---
-layout: post
+layout: single
 title: "Assignment 2: Manual vs. Automated Geocoding"
 date: 2026-11-08
+author_profile: true
 ---
 
 # Manual vs. Automated Geocoding: Mapping *1 the Road*
 
-**Mohamed Alharbi and Ahmed Al Harbi**
+**Mohamed Alharbi and Ahmed Alharbi**
 
 ## Introduction
 
