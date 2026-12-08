@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: single
 title: "Assignment 3: Mapping Occupations in Sacramento in 1920 Using AI"
 date: 2026-11-30
 ---
