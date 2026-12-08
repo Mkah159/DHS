@@ -1,0 +1,453 @@
+﻿id,occupation_raw,occupation,category,address_raw,address_clean,city,year,source_page,latitude,longitude,geocode_status,geocode_readiness,verification_status,cleaning_notes
+001,watchmkr,Watchmaker,"Industrial, construction and trades",521 P,"521 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+002,clk,Clerk,"Clerical, finance and management",711½ P,"711½ P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+003,lab,Laborer,"Industrial, construction and trades",222 P,"222 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+004,salsn,Salesman,"Retail, hospitality and personal services",2767 Portola way,"2767 Portola Way, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+005,bottler,Bottler,"Industrial, construction and trades",1010 V,"1010 V Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+006,cigars,cigars,Other or uncertain,1099½ 23d,"1099½ 23rd Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+007,boilermkr,Boilermaker,"Industrial, construction and trades",2151 2d av,"2151 2nd Avenue, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+008,lab,Laborer,"Industrial, construction and trades",rear 715 P,"715 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+009,lab,Laborer,"Industrial, construction and trades",rear 715 P,"715 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+010,fireman,Fireman,"Professional, education and public service",2221 33d,"2221 33rd Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+011,2d hd gds,2d hd gds,Other or uncertain,514 O,"514 O Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+012,clk,Clerk,"Clerical, finance and management",1031 H,"1031 H Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+013,stngr,Stenographer,"Clerical, finance and management",1322 P,"1322 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+014,clk,Clerk,"Clerical, finance and management",1322 P,"1322 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+015,peddler,Peddler,"Retail, hospitality and personal services",1322 P,"1322 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+016,clk,Clerk,"Clerical, finance and management",1322 P,"1322 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+017,elec,Electrician,"Industrial, construction and trades",3208 2d av,"3208 2nd Avenue, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+018,bond broker,Bond broker,"Clerical, finance and management",805 K,"805 K Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+019,tchr,Teacher,"Professional, education and public service",3208 2d av,"3208 2nd Avenue, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+020,clk,Clerk,"Clerical, finance and management",620 30th,"620 30th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+021,mgr,Manager,"Clerical, finance and management",620 30th,"620 30th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+022,clk,Clerk,"Clerical, finance and management",620 30th,"620 30th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+023,waiter,Waiter,"Retail, hospitality and personal services",1021 10th,"1021 10th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+024,lab,Laborer,"Industrial, construction and trades",216 Q,"216 Q Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+025,cupola tndr,Cupola tender,"Industrial, construction and trades",1614 W,"1614 W Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+026,colr,colr,Other or uncertain,2210 W,"2210 W Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+027,tel opr,Telephone operator,"Clerical, finance and management",1426 H,"1426 H Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+028,salsn,Salesman,"Retail, hospitality and personal services",1974 35th,"1974 35th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+029,finisher,Finisher,"Industrial, construction and trades",518 N,"518 N Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+030,clk,Clerk,"Clerical, finance and management",1237C G,"1237C G Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+031,mach,Machinist,"Industrial, construction and trades",3123 Santa Cruz way,"3123 Santa Cruz Way, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+032,clk,Clerk,"Clerical, finance and management",1237C G,"1237C G Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+033,elec,Electrician,"Industrial, construction and trades",2024 Burnett Way,"2024 Burnett Way, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+034,driver,Driver,Transportation and logistics,2024 Burnett Way,"2024 Burnett Way, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+035,tel opr,Telephone operator,"Clerical, finance and management",2024 Burnett way,"2024 Burnett Way, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+036,lab,Laborer,"Industrial, construction and trades",621 9th,"621 9th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+037,lab,Laborer,"Industrial, construction and trades",516 R,"516 R Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+038,lab,Laborer,"Industrial, construction and trades",818 L,"818 L Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+039,lab,Laborer,"Industrial, construction and trades",rear 420 Q,"420 Q Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+040,driver,Driver,Transportation and logistics,1929 E,"1929 E Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+041,lab,Laborer,"Industrial, construction and trades",1521 8th,"1521 8th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+042,barber,Barber,"Retail, hospitality and personal services",1007 I,"1007 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+043,smstrs,Seamstress,"Industrial, construction and trades",905 P,"905 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+044,clk,Clerk,"Clerical, finance and management",1420C 22d,"1420C 22nd Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+045,butcher,Butcher,"Industrial, construction and trades",714 L,"714 L Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+046,reporter,Reporter,"Professional, education and public service",2727 M,"2727 M Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+047,trust officer,Trust officer,"Clerical, finance and management",2033 25th,"2033 25th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+048,sticker,sticker,Other or uncertain,2704 W,"2704 W Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+049,tel opr,Telephone operator,"Clerical, finance and management",1824½ L,"1824½ L Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+050,tailor,Tailor,"Retail, hospitality and personal services",822 17th,"822 17th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+051,City Auditor,City Auditor,"Professional, education and public service",2215 M,"2215 M Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+052,clk,Clerk,"Clerical, finance and management",2927 I,"2927 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+053,clk,Clerk,"Clerical, finance and management",1215 G,"1215 G Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+054,vulc,Vulcanizer,"Industrial, construction and trades",1107½ D,"1107½ D Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+055,carmn,carmn,Other or uncertain,2765 Stockton boul,"2765 Stockton Boulevard, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+056,carp,Carpenter,"Industrial, construction and trades",1026 15th,"1026 15th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+057,draftsman,Draftsman,"Industrial, construction and trades",1612 14th,"1612 14th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+058,traffic mngr,Traffic manager,Transportation and logistics,1862 4th av,"1862 4th Avenue, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+059,tile setter,Tile setter,"Industrial, construction and trades",2610 I,"2610 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+060,lab,Laborer,"Industrial, construction and trades",714 L,"714 L Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+061,watchmkr,Watchmaker,"Industrial, construction and trades",2614 I,"2614 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+062,stockmn,stockmn,Other or uncertain,2021 Yale,"2021 Yale, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,review,not manually verified,Occupation interpretation needs review; Street type or locality needs review
+063,mach,Machinist,"Industrial, construction and trades",2115 27th,"2115 27th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+064,boxmkr,Box maker,"Industrial, construction and trades",816 H,"816 H Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+065,telg editor,Telegraph editor,"Professional, education and public service",1504 P,"1504 P Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+066,stngr,Stenographer,"Clerical, finance and management",2915 I,"2915 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+067,tchr,Teacher,"Professional, education and public service",1420C 22d,"1420C 22nd Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+068,lab,Laborer,"Industrial, construction and trades",1824 3d,"1824 3rd Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+069,lab,Laborer,"Industrial, construction and trades",229½ N,"229½ N Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+070,mech,Mechanic,"Industrial, construction and trades",817 25th,"817 25th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+071,towel supp,towel supp,Other or uncertain,2927 I,"2927 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+072,barber,Barber,"Retail, hospitality and personal services",1116 8th,"1116 8th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+073,molder,Molder,"Industrial, construction and trades",508 11th,"508 11th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+074,stngr,Stenographer,"Clerical, finance and management",2927 I,"2927 I Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+075,waiter,Waiter,"Retail, hospitality and personal services",607 L,"607 L Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+076,blksmth,Blacksmith,"Industrial, construction and trades",2111 9th,"2111 9th Street, Sacramento, California, USA",Sacramento,1920,10,,,not attempted,candidate,not manually verified,
+077,police,Police,"Professional, education and public service",2516 San Fernando Way,"2516 San Fernando Way, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+078,police,Police,"Professional, education and public service",1120 21st,"1120 21st Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+079,clk,Clerk,"Clerical, finance and management",1120 21st,"1120 21st Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+080,carp,Carpenter,"Industrial, construction and trades",4923 16th av,"4923 16th Avenue, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+081,miner,Miner,"Industrial, construction and trades",1115 I,"1115 I Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+082,treas,Treasurer,"Clerical, finance and management",731 H,"731 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+083,porter,Porter,"Retail, hospitality and personal services",1216B O,"1216B O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+084,clk,Clerk,"Clerical, finance and management",1216B O,"1216B O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+085,batterymn,Battery worker,"Industrial, construction and trades",1216B O,"1216B O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+086,porter,Porter,"Retail, hospitality and personal services",818½ K,"818½ K Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+087,salsn,Salesman,"Retail, hospitality and personal services",401C 15th,"401C 15th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+088,chemist,Chemist,"Professional, education and public service",2815 21st,"2815 21st Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+089,phys,Physician,"Professional, education and public service",2815 21st,"2815 21st Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+090,agt,agt,Other or uncertain,2973 Franklin boul,"2973 Franklin Boulevard, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+091,lab,Laborer,"Industrial, construction and trades",3908 6th av,"3908 6th Avenue, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+092,lab,Laborer,"Industrial, construction and trades",1616 3d,"1616 3rd Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+093,truck bldr,Truck builder,"Industrial, construction and trades",1317 17th,"1317 17th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+094,lab,Laborer,"Industrial, construction and trades",922 E,"922 E Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+095,lab,Laborer,"Industrial, construction and trades",1812 6th,"1812 6th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+096,stngr,Stenographer,"Clerical, finance and management",1523 F,"1523 F Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+097,folder,Folder,"Industrial, construction and trades",903 28th,"903 28th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+098,dep colr,Deputy collector,"Professional, education and public service",903 28th,"903 28th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+099,spec officer,spec officer,Other or uncertain,2019 18th,"2019 18th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+100,lab,Laborer,"Industrial, construction and trades",rear 1125 Q,"1125 Q Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+101,carp,Carpenter,"Industrial, construction and trades",1516 9th,"1516 9th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+102,carp,Carpenter,"Industrial, construction and trades",1516 9th,"1516 9th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+103,clk,Clerk,"Clerical, finance and management",1516 9th,"1516 9th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+104,mach,Machinist,"Industrial, construction and trades",1116 G,"1116 G Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+105,cashr,Cashier,"Retail, hospitality and personal services",910 H,"910 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+106,watchman,Watchman,"Professional, education and public service",517 M,"517 M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+107,lab,Laborer,"Industrial, construction and trades",1920 4th,"1920 4th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+108,clk,Clerk,"Clerical, finance and management",1215 O,"1215 O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+109,mach,Machinist,"Industrial, construction and trades",1916 6th,"1916 6th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+110,lab,Laborer,"Industrial, construction and trades",1913 M,"1913 M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+111,lab,Laborer,"Industrial, construction and trades",1319 17th,"1319 17th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+112,farmer,Farmer,Agriculture,607½ T,"607½ T Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+113,mach,Machinist,"Industrial, construction and trades",1808 7th,"1808 7th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+114,supt,supt,Other or uncertain,325 19th,"325 19th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+115,lab,Laborer,"Industrial, construction and trades",2724 Santa Clara way,"2724 Santa Clara Way, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+116,dentist,Dentist,"Professional, education and public service",2858 2d av,"2858 2nd Avenue, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+117,mech,Mechanic,"Industrial, construction and trades",3021 W,"3021 W Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+118,carp,Carpenter,"Industrial, construction and trades",2607 28th,"2607 28th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+119,mech,Mechanic,"Industrial, construction and trades",2607 28th,"2607 28th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+120,trav aud,Traveling auditor,"Clerical, finance and management",709 22d,"709 22nd Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+121,driver,Driver,Transportation and logistics,704 15th,"704 15th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+122,lab,Laborer,"Industrial, construction and trades",3042 Marshall way,"3042 Marshall Way, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+123,cementwkr,Cement worker,"Industrial, construction and trades",815 7th,"815 7th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+124,civ eng,Civil engineer,"Professional, education and public service",2109½ J,"2109½ J Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+125,cabtmkr,Cabinetmaker,"Industrial, construction and trades",2513 I,"2513 I Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+126,poultryman,Poultryman,Agriculture,1863 65th,"1863 65th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+127,lab,Laborer,"Industrial, construction and trades",1221 8th,"1221 8th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+128,priv stenogr,Private stenographer,"Clerical, finance and management",1314 H,"1314 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+129,lab,Laborer,"Industrial, construction and trades",1119 F,"1119 F Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+130,clk,Clerk,"Clerical, finance and management",1119 F,"1119 F Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+131,plasterer,Plasterer,"Industrial, construction and trades",3540 Folsom boul,"3540 Folsom Boulevard, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+132,welder,Welder,"Industrial, construction and trades",1807 O,"1807 O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+133,lab,Laborer,"Industrial, construction and trades",1716 M,"1716 M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+134,tinsmith,Tinsmith,"Industrial, construction and trades",2717 Santa Clara way,"2717 Santa Clara Way, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+135,lab,Laborer,"Industrial, construction and trades",1616 E,"1616 E Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+136,porter,Porter,"Retail, hospitality and personal services",2017 H,"2017 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+137,carp,Carpenter,"Industrial, construction and trades",3350 Y,"3350 Y Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+138,clk,Clerk,"Clerical, finance and management",1229A O,"1229A O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+139,janitor,Janitor,"Retail, hospitality and personal services",501½ M,"501½ M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+140,janitor,Janitor,"Retail, hospitality and personal services",501½ M,"501½ M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+141,meats,meats,Other or uncertain,501½ M,"501½ M Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+142,lab,Laborer,"Industrial, construction and trades",116 K,"116 K Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+143,clk,Clerk,"Clerical, finance and management",1210 O,"1210 O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+144,groceteria,groceteria,Other or uncertain,1210 O,"1210 O Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+145,dep Co Assessor,Deputy county assessor,"Professional, education and public service",135 La Purissima way,"135 La Purissima Way, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+146,mach,Machinist,"Industrial, construction and trades",1701 29th,"1701 29th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+147,salsn,Salesman,"Retail, hospitality and personal services",301 25th,"301 25th Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+148,embalmer,Embalmer,"Professional, education and public service",1400 K,"1400 K Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+149,brkmn,Brakeman,Transportation and logistics,2218 H,"2218 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+150,musician,Musician,"Professional, education and public service",2218 H,"2218 H Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+151,bkpr,Bookkeeper,"Clerical, finance and management",1529 K,"1529 K Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+152,clk,Clerk,"Clerical, finance and management",1529 K,"1529 K Street, Sacramento, California, USA",Sacramento,1920,11,,,not attempted,candidate,not manually verified,
+153,lab,Laborer,"Industrial, construction and trades",1606 48th,"1606 48th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+154,lab,Laborer,"Industrial, construction and trades",1114 P,"1114 P Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+155,farmer,Farmer,Agriculture,2237 33d,"2237 33rd Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+156,eng,eng,Other or uncertain,616 14th,"616 14th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+157,janitor,Janitor,"Retail, hospitality and personal services",1409½ E,"1409½ E Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+158,clk,Clerk,"Clerical, finance and management",2551 30th,"2551 30th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+159,teller,Teller,"Clerical, finance and management",727 8th,"727 8th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+160,clk,Clerk,"Clerical, finance and management",1416 17th,"1416 17th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+161,porter,Porter,"Retail, hospitality and personal services",1416 17th,"1416 17th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+162,clk,Clerk,"Clerical, finance and management",1416 17th,"1416 17th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+163,tel opr,Telephone operator,"Clerical, finance and management",1715 X,"1715 X Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+164,carman,carman,Other or uncertain,2909 35th,"2909 35th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+165,clk,Clerk,"Clerical, finance and management",1301 2d,"1301 2nd Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+166,clk,Clerk,"Clerical, finance and management",3161 Y,"3161 Y Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+167,lab,Laborer,"Industrial, construction and trades",1619½ D,"1619½ D Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+168,dentist,Dentist,"Professional, education and public service",2204 P,"2204 P Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+169,clk,Clerk,"Clerical, finance and management",731 I,"731 I Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+170,lab,Laborer,"Industrial, construction and trades",rear 810 Q,"810 Q Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+171,clk,Clerk,"Clerical, finance and management",2727 N,"2727 N Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+172,clk,Clerk,"Clerical, finance and management",2727 N,"2727 N Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+173,elec insptr,Electrical inspector,"Professional, education and public service",3252 2d av,"3252 2nd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+174,stenogr,Stenographer,"Clerical, finance and management",1424 G,"1424 G Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+175,tchr,Teacher,"Professional, education and public service",1510 22d,"1510 22nd Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+176,mach,Machinist,"Industrial, construction and trades",515 30th,"515 30th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+177,tchr,Teacher,"Professional, education and public service",719 10th,"719 10th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+178,clk,Clerk,"Clerical, finance and management",2007 J,"2007 J Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+179,nurse,Nurse,"Professional, education and public service",1016 19th,"1016 19th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+180,clk,Clerk,"Clerical, finance and management",814B 11th,"814B 11th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+181,molder,Molder,"Industrial, construction and trades",1526 F,"1526 F Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+182,opr,opr,Other or uncertain,826 H,"826 H Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+183,bkpr,Bookkeeper,"Clerical, finance and management",2112 N,"2112 N Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+184,opr,opr,Other or uncertain,826 H,"826 H Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+185,stenogr,Stenographer,"Clerical, finance and management",1910 I,"1910 I Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+186,waiter,Waiter,"Retail, hospitality and personal services",rear 403 O,"403 O Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+187,mach,Machinist,"Industrial, construction and trades",1915 M,"1915 M Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+188,bkpr,Bookkeeper,"Clerical, finance and management",814B 11th,"814B 11th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+189,janitor,Janitor,"Retail, hospitality and personal services",1018 G,"1018 G Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+190,cigars,cigars,Other or uncertain,1724 H,"1724 H Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+191,farmer,Farmer,Agriculture,2112 N,"2112 N Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+192,lab,Laborer,"Industrial, construction and trades",726 16th,"726 16th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+193,driver,Driver,Transportation and logistics,3339 3d av,"3339 3rd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+194,master mariner,Master mariner,Transportation and logistics,3327 3d av,"3327 3rd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+195,brklyr,Bricklayer,"Industrial, construction and trades",3908 J,"3908 J Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+196,salsn,Salesman,"Retail, hospitality and personal services",3241 U,"3241 U Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+197,hoseman,hoseman,Other or uncertain,1417 12th,"1417 12th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+198,salsn,Salesman,"Retail, hospitality and personal services",3908 J,"3908 J Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+199,plumber,Plumber,"Industrial, construction and trades",1526 F,"1526 F Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+200,pharm,Pharmacist,"Professional, education and public service",1510 10th,"1510 10th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+201,boiltmkr,Boilermaker,"Industrial, construction and trades",1425 Q,"1425 Q Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+202,bkpr,Bookkeeper,"Clerical, finance and management",1509 I,"1509 I Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+203,ironwkr,Ironworker,"Industrial, construction and trades",2403 V,"2403 V Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+204,lab,Laborer,"Industrial, construction and trades",726 16th,"726 16th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+205,lab,Laborer,"Industrial, construction and trades",316½ K,"316½ K Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+206,lab,Laborer,"Industrial, construction and trades",901 8th,"901 8th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+207,emp sec,emp sec,Other or uncertain,4620 McKinley boul,"4620 McKinley Boulevard, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+208,nurse,Nurse,"Professional, education and public service",1005 F,"1005 F Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+209,clk,Clerk,"Clerical, finance and management",1701 W,"1701 W Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+210,switch tndr,Switch tender,Transportation and logistics,608 Q,"608 Q Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+211,clk,Clerk,"Clerical, finance and management",2403 V,"2403 V Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+212,mach,Machinist,"Industrial, construction and trades",3501 6th av,"3501 6th Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+213,lab,Laborer,"Industrial, construction and trades",2834 31st,"2834 31st Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+214,machhd,machhd,Other or uncertain,1631 J,"1631 J Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+215,eng,eng,Other or uncertain,1945 2d av,"1945 2nd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+216,mach,Machinist,"Industrial, construction and trades",1945 2d av,"1945 2nd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+217,clk,Clerk,"Clerical, finance and management",1945 2d av,"1945 2nd Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+218,clk,Clerk,"Clerical, finance and management",2752 Santa Clara way,"2752 Santa Clara Way, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+219,millman,Millman,"Industrial, construction and trades",2752 Santa Clara way,"2752 Santa Clara Way, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+220,opr,opr,Other or uncertain,715 8th,"715 8th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+221,painter,Painter,"Industrial, construction and trades",1408 7th,"1408 7th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+222,lab,Laborer,"Industrial, construction and trades",1715½ 18th,"1715½ 18th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+223,motor car supt,motor car supt,Other or uncertain,1520 20th,"1520 20th Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+224,heater,heater,Other or uncertain,4059 4th av,"4059 4th Avenue, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+225,tailor,Tailor,"Retail, hospitality and personal services",1301 L,"1301 L Street, Sacramento, California, USA",Sacramento,1920,12,,,not attempted,candidate,not manually verified,
+226,stenogr,Stenographer,"Clerical, finance and management",1115 L,"1115 L Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+227,carp,Carpenter,"Industrial, construction and trades",1212 D,"1212 D Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+228,lino opr,Linotype operator,"Industrial, construction and trades",1620 34th,"1620 34th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+229,carp,Carpenter,"Industrial, construction and trades",725 G,"725 G Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+230,lab,Laborer,"Industrial, construction and trades",rear 315 N,"315 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+231,lab,Laborer,"Industrial, construction and trades",320 T,"320 T Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+232,carp,Carpenter,"Industrial, construction and trades",2107 3d,"2107 3rd Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+233,meats,meats,Other or uncertain,320 T,"320 T Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+234,mech,Mechanic,"Industrial, construction and trades",2007 J,"2007 J Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+235,Med Exam-iners,Med Exam-iners,Other or uncertain,1710 12th,"1710 12th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+236,lab,Laborer,"Industrial, construction and trades",1007 E,"1007 E Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+237,lab,Laborer,"Industrial, construction and trades",404 O,"404 O Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+238,chf clk,Chief clerk,"Clerical, finance and management",1103 O,"1103 O Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+239,waiter,Waiter,"Retail, hospitality and personal services",1522 5th,"1522 5th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+240,lab,Laborer,"Industrial, construction and trades",610 4th Brodk,"610 4th Brodk, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,review,not manually verified,Historical locality or street name needs review; Street type or locality needs review
+241,lab,Laborer,"Industrial, construction and trades",rear 1720 Q,"1720 Q Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+242,farmer,Farmer,Agriculture,807 S,"807 S Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+243,barber,Barber,"Retail, hospitality and personal services",326½ O,"326½ O Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+244,foreman,foreman,Other or uncertain,1730 9th,"1730 9th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+245,lab,Laborer,"Industrial, construction and trades",1306 6th,"1306 6th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+246,lab,Laborer,"Industrial, construction and trades",1306 6th,"1306 6th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+247,County Supervisor,County Supervisor,"Professional, education and public service",1501 F,"1501 F Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+248,carp,Carpenter,"Industrial, construction and trades",614 N,"614 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+249,foreman,foreman,Other or uncertain,2925 Sacto boul,"2925 Sacto Boulevard, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,review,not manually verified,Occupation interpretation needs review; Historical locality or street name needs review
+250,bkr,bkr,Other or uncertain,2530 T,"2530 T Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+251,l grocer,l grocer,Other or uncertain,421 E,"421 E Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+252,brewer,Brewer,"Industrial, construction and trades",2504 S,"2504 S Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+253,lab,Laborer,"Industrial, construction and trades",324 N,"324 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+254,hoseman,hoseman,Other or uncertain,3410 3d av,"3410 3rd Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+255,lab,Laborer,"Industrial, construction and trades",rear 321 N,"321 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+256,lab,Laborer,"Industrial, construction and trades",681 9th,"681 9th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+257,carp,Carpenter,"Industrial, construction and trades",1430 H,"1430 H Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+258,typist,Typist,"Clerical, finance and management",1430 H,"1430 H Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+259,farmer,Farmer,Agriculture,1815 I,"1815 I Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+260,mach,Machinist,"Industrial, construction and trades",3516 7th av,"3516 7th Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+261,lab,Laborer,"Industrial, construction and trades",910 14th,"910 14th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+262,coffee parlor,coffee parlor,Other or uncertain,316½ K,"316½ K Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+263,clk,Clerk,"Clerical, finance and management",709 9th,"709 9th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+264,clk,Clerk,"Clerical, finance and management",709 9th,"709 9th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+265,2d hd gds,2d hd gds,Other or uncertain,1014½ 3d,"1014½ 3rd Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+266,meat ctr,Meat cutter,"Industrial, construction and trades",501½ M,"501½ M Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+267,mason,Mason,"Industrial, construction and trades",1531 7th,"1531 7th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+268,molder,Molder,"Industrial, construction and trades",3011 G,"3011 G Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+269,foreman,foreman,Other or uncertain,3011 G,"3011 G Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+270,molder,Molder,"Industrial, construction and trades",2609 K,"2609 K Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+271,mach,Machinist,"Industrial, construction and trades",3019 G,"3019 G Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+272,mach,Machinist,"Industrial, construction and trades",1114 E,"1114 E Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+273,carp,Carpenter,"Industrial, construction and trades",3985 3d av,"3985 3rd Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+274,pres,President,"Clerical, finance and management",2102 H,"2102 H Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+275,switchman,Switchman,Transportation and logistics,530 10th,"530 10th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+276,lab,Laborer,"Industrial, construction and trades",1910 N,"1910 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+277,vulc,Vulcanizer,"Industrial, construction and trades",924 12th,"924 12th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+278,planing mill rear,planing mill rear,Other or uncertain,1910 N,"1910 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+279,car bldr,Car builder,"Industrial, construction and trades",3008 F,"3008 F Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+280,repr,repr,Other or uncertain,3418 1st av,"3418 1st Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+281,nurse,Nurse,"Professional, education and public service",601 10th,"601 10th Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+282,auto repr,Automobile repairer,"Industrial, construction and trades",2916 N,"2916 N Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+283,painter,Painter,"Industrial, construction and trades",1711 T,"1711 T Street, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+284,painter,Painter,"Industrial, construction and trades",3271 8th av,"3271 8th Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+285,clk,Clerk,"Clerical, finance and management",508½ Calif,"508½ Calif, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,review,not manually verified,Fractional house number retained; may need fallback; Historical locality or street name needs review; Street type or locality needs review
+286,clk,Clerk,"Clerical, finance and management",3901 2d av,"3901 2nd Avenue, Sacramento, California, USA",Sacramento,1920,13,,,not attempted,candidate,not manually verified,
+287,clk,Clerk,"Clerical, finance and management",1014 41st,"1014 41st Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+288,bkpr,Bookkeeper,"Clerical, finance and management",1917 20th,"1917 20th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+289,paper ctr,Paper cutter,"Industrial, construction and trades",1208 18th,"1208 18th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+290,clk,Clerk,"Clerical, finance and management",316½ K,"316½ K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+291,mech,Mechanic,"Industrial, construction and trades",2624 35th,"2624 35th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+292,Chief S F D,Chief S F D,Other or uncertain,811 27th,"811 27th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+293,carp,Carpenter,"Industrial, construction and trades",1621 L,"1621 L Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+294,lab,Laborer,"Industrial, construction and trades",322½ Q,"322½ Q Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+295,dressmkr,Dressmaker,"Industrial, construction and trades",816 H,"816 H Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+296,stenogr,Stenographer,"Clerical, finance and management",1827½ T,"1827½ T Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+297,hostler,Hostler,Transportation and logistics,2916 N,"2916 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+298,plumber,Plumber,"Industrial, construction and trades",711 7th,"711 7th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+299,lab,Laborer,"Industrial, construction and trades",608 2d Brodk,"608 2nd Brodk, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,review,not manually verified,Historical locality or street name needs review; Street type or locality needs review
+300,chauf,Chauffeur,Transportation and logistics,2100 K,"2100 K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+301,lab,Laborer,"Industrial, construction and trades",2916 N,"2916 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+302,boilermkr,Boilermaker,"Industrial, construction and trades",1238 G,"1238 G Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+303,stenogr,Stenographer,"Clerical, finance and management",714 11th,"714 11th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+304,stenogr,Stenographer,"Clerical, finance and management",2626 Franklin boul,"2626 Franklin Boulevard, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+305,mach,Machinist,"Industrial, construction and trades",3404 1st,"3404 1st Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+306,bkpr,Bookkeeper,"Clerical, finance and management",1730 T,"1730 T Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+307,tchr,Teacher,"Professional, education and public service",1807 K,"1807 K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+308,mech,Mechanic,"Industrial, construction and trades",4101 V,"4101 V Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+309,lab,Laborer,"Industrial, construction and trades",517 M,"517 M Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+310,bkpr,Bookkeeper,"Clerical, finance and management",1910 N,"1910 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+311,cond,Conductor,Transportation and logistics,1704½ F,"1704½ F Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+312,elec opr,elec opr,Other or uncertain,1305½ G,"1305½ G Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+313,fruit buyer,Fruit buyer,"Retail, hospitality and personal services",2921 Sacto boul,"2921 Sacto Boulevard, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,review,not manually verified,Historical locality or street name needs review
+314,clk,Clerk,"Clerical, finance and management",1814 X,"1814 X Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+315,blksmith,Blacksmith,"Industrial, construction and trades",2940 34th,"2940 34th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+316,clk,Clerk,"Clerical, finance and management",221 J,"221 J Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+317,lab,Laborer,"Industrial, construction and trades",613 N,"613 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+318,peddler,Peddler,"Retail, hospitality and personal services",309½ Q,"309½ Q Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+319,carmn,carmn,Other or uncertain,708½ K,"708½ K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; Fractional house number retained; may need fallback
+320,clk,Clerk,"Clerical, finance and management",708½ K,"708½ K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+321,painter,Painter,"Industrial, construction and trades",905 H,"905 H Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+322,salsn,Salesman,"Retail, hospitality and personal services",2401 14th,"2401 14th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+323,foreman,foreman,Other or uncertain,916 E,"916 E Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+324,car bldr,Car builder,"Industrial, construction and trades",1905 L,"1905 L Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+325,mach,Machinist,"Industrial, construction and trades",1016 N,"1016 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+326,gen agt,General agent,"Clerical, finance and management",1325 H,"1325 H Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+327,mach,Machinist,"Industrial, construction and trades",1905 L,"1905 L Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+328,cashr,Cashier,"Retail, hospitality and personal services",2101 H,"2101 H Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+329,lab,Laborer,"Industrial, construction and trades",1704½ F,"1704½ F Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+330,car repr,Car repairer,"Industrial, construction and trades",3736 43d,"3736 43rd Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+331,painter,Painter,"Industrial, construction and trades",714 11th,"714 11th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+332,clk,Clerk,"Clerical, finance and management",3341 10th,"3341 10th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+333,tchr,Teacher,"Professional, education and public service",1718 M,"1718 M Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+334,carp,Carpenter,"Industrial, construction and trades",4128 Catala way,"4128 Catala Way, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+335,painter,Painter,"Industrial, construction and trades",515 13th,"515 13th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+336,soft drinks,soft drinks,Other or uncertain,1010 P,"1010 P Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+337,lndrywkr,Laundry worker,"Industrial, construction and trades",1627 11th,"1627 11th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+338,nurse,Nurse,"Professional, education and public service",601 10th,"601 10th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+339,seams,seams,Other or uncertain,1627 11th,"1627 11th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+340,stenogr,Stenographer,"Clerical, finance and management",1550 39th,"1550 39th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+341,lndrywkr,Laundry worker,"Industrial, construction and trades",1627 11th,"1627 11th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+342,lab,Laborer,"Industrial, construction and trades",2534 31st,"2534 31st Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+343,lab,Laborer,"Industrial, construction and trades",2534 31st,"2534 31st Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+344,lab,Laborer,"Industrial, construction and trades",1919 I,"1919 I Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+345,lawyer,Lawyer,"Professional, education and public service",1807 K,"1807 K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+346,foreman,foreman,Other or uncertain,3806 7th av,"3806 7th Avenue, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+347,stenogr,Stenographer,"Clerical, finance and management",2921 Sacto boul,"2921 Sacto Boulevard, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,review,not manually verified,Historical locality or street name needs review
+348,grocer,Grocer,"Retail, hospitality and personal services",5200 Folsom boul,"5200 Folsom Boulevard, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+349,lab,Laborer,"Industrial, construction and trades",718 8th,"718 8th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+350,clk,Clerk,"Clerical, finance and management",905 P,"905 P Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+351,eng,eng,Other or uncertain,2940 34th,"2940 34th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+352,salsn,Salesman,"Retail, hospitality and personal services",2112 T,"2112 T Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+353,tchr,Teacher,"Professional, education and public service",811 27th,"811 27th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+354,elec opr,elec opr,Other or uncertain,515 13th,"515 13th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+355,stenogr,Stenographer,"Clerical, finance and management",5200 Folsom boul,"5200 Folsom Boulevard, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+356,collarmkr,Collar maker,"Industrial, construction and trades",404 19th,"404 19th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+357,lab,Laborer,"Industrial, construction and trades",308½ 10th,"308½ 10th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+358,mach,Machinist,"Industrial, construction and trades",601 10th,"601 10th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+359,riveter,Riveter,"Industrial, construction and trades",2000 N,"2000 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+360,teller,Teller,"Clerical, finance and management",2518 U,"2518 U Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+361,lab,Laborer,"Industrial, construction and trades",1906 O,"1906 O Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+362,metalwkr,Metalworker,"Industrial, construction and trades",1401 P,"1401 P Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+363,car repr,Car repairer,"Industrial, construction and trades",1515 5th,"1515 5th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+364,driver,Driver,Transportation and logistics,821 E,"821 E Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+365,lab,Laborer,"Industrial, construction and trades",2905 N,"2905 N Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+366,lab,Laborer,"Industrial, construction and trades",1410 2d,"1410 2nd Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+367,driver,Driver,Transportation and logistics,425½ O,"425½ O Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+368,asst,asst,Other or uncertain,1312B I,"1312B I Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; House number suffix retained; may need fallback
+369,lab,Laborer,"Industrial, construction and trades",318 O,"318 O Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+370,driver,Driver,Transportation and logistics,3929 Y,"3929 Y Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+371,entertainer,Entertainer,"Professional, education and public service",708½ K,"708½ K Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+372,shoemkr,Shoemaker,"Industrial, construction and trades",1422 14th,"1422 14th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+373,watchmkr,Watchmaker,"Industrial, construction and trades",1201 L,"1201 L Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+374,register,register,Other or uncertain,322 21st,"322 21st Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+375,buffer,buffer,Other or uncertain,711 O,"711 O Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+376,clk,Clerk,"Clerical, finance and management",628 7th,"628 7th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+377,sec,Secretary,"Clerical, finance and management",2415 30th,"2415 30th Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+378,foreman,foreman,Other or uncertain,2180 3d av,"2180 3rd Avenue, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+379,lab,Laborer,"Industrial, construction and trades",2180 3d av,"2180 3rd Avenue, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+380,lab,Laborer,"Industrial, construction and trades",727 I,"727 I Street, Sacramento, California, USA",Sacramento,1920,14,,,not attempted,candidate,not manually verified,
+381,clk,Clerk,"Clerical, finance and management",322 21st,"322 21st Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+382,tchr,Teacher,"Professional, education and public service",2130 P,"2130 P Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+383,cook,Cook,"Retail, hospitality and personal services",503½ K,"503½ K Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+384,lab,Laborer,"Industrial, construction and trades",1213 T,"1213 T Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+385,restaurant,restaurant,Other or uncertain,1624 K,"1624 K Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+386,lab,Laborer,"Industrial, construction and trades",2110 6th,"2110 6th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+387,lab,Laborer,"Industrial, construction and trades",rear 608 P,"608 P Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+388,auto trmr,Automobile trimmer,"Industrial, construction and trades",2569 27th,"2569 27th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+389,clk,Clerk,"Clerical, finance and management",4942 11th av,"4942 11th Avenue, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+390,emp,emp,Other or uncertain,4942 11th av,"4942 11th Avenue, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+391,lab,Laborer,"Industrial, construction and trades",4942 11th av,"4942 11th Avenue, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+392,baker,Baker,"Industrial, construction and trades",2020 J,"2020 J Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+393,printer,Printer,"Industrial, construction and trades",1109½ L,"1109½ L Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+394,brkmn,Brakeman,Transportation and logistics,1016½ 5th,"1016½ 5th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+395,whsemn,Warehouseman,Transportation and logistics,809 M,"809 M Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+396,musician,Musician,"Professional, education and public service",809 M,"809 M Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+397,clk,Clerk,"Clerical, finance and management",2100 I,"2100 I Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+398,stockman,stockman,Other or uncertain,2301 O,"2301 O Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+399,carp,Carpenter,"Industrial, construction and trades",425½ O,"425½ O Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+400,driver,Driver,Transportation and logistics,2025 O,"2025 O Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+401,tchr,Teacher,"Professional, education and public service",908½ K,"908½ K Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+402,lab,Laborer,"Industrial, construction and trades",715 P,"715 P Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+403,writer,Writer,"Professional, education and public service",1012 6th,"1012 6th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+404,lab,Laborer,"Industrial, construction and trades",rear 321 N,"321 N Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Rear unit: base address used for geocoding
+405,clk,Clerk,"Clerical, finance and management",5829 Folsom boul,"5829 Folsom Boulevard, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+406,porter,Porter,"Retail, hospitality and personal services",1415 19th,"1415 19th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+407,boilermkr,Boilermaker,"Industrial, construction and trades",321 U,"321 U Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+408,lab,Laborer,"Industrial, construction and trades",1211 G,"1211 G Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+409,lab,Laborer,"Industrial, construction and trades",1329 5th,"1329 5th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+410,lab,Laborer,"Industrial, construction and trades",726 P,"726 P Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+411,clk,Clerk,"Clerical, finance and management",1329 5th,"1329 5th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+412,lab,Laborer,"Industrial, construction and trades",1329 5th,"1329 5th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+413,lab,Laborer,"Industrial, construction and trades",1329 5th,"1329 5th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+414,lab,Laborer,"Industrial, construction and trades",1615 R,"1615 R Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+415,switchman,Switchman,Transportation and logistics,1017 29th,"1017 29th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+416,mngr,Manager,"Clerical, finance and management",2630 O,"2630 O Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+417,driver,Driver,Transportation and logistics,2305 4th,"2305 4th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+418,printer,Printer,"Industrial, construction and trades",528½ J,"528½ J Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+419,clk,Clerk,"Clerical, finance and management",310 24th,"310 24th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+420,bkpr,Bookkeeper,"Clerical, finance and management",615 12th,"615 12th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+421,trmr,trmr,Other or uncertain,1021 10th,"1021 10th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+422,mach,Machinist,"Industrial, construction and trades",516 15th,"516 15th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+423,eng,eng,Other or uncertain,1421 10th,"1421 10th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+424,salsn,Salesman,"Retail, hospitality and personal services",1421 10th,"1421 10th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+425,pur agt,Purchasing agent,"Clerical, finance and management",2516 N,"2516 N Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+426,bkpr,Bookkeeper,"Clerical, finance and management",1622 F,"1622 F Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+427,clk,Clerk,"Clerical, finance and management",1421 10th,"1421 10th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+428,clk,Clerk,"Clerical, finance and management",1223 27th,"1223 27th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+429,salsn,Salesman,"Retail, hospitality and personal services",1421 10th,"1421 10th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+430,clk,Clerk,"Clerical, finance and management",1622 F,"1622 F Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+431,watchmkr,Watchmaker,"Industrial, construction and trades",1011A F,"1011A F Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+432,watchman,Watchman,"Professional, education and public service",1623½ Q,"1623½ Q Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+433,mach,Machinist,"Industrial, construction and trades",1015 23d,"1015 23rd Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+434,eng,eng,Other or uncertain,2611 41st,"2611 41st Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review
+435,clk,Clerk,"Clerical, finance and management",1606½ J,"1606½ J Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+436,lab,Laborer,"Industrial, construction and trades",1606½ J,"1606½ J Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Fractional house number retained; may need fallback
+437,rancher,Rancher,Agriculture,1410 8th,"1410 8th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+438,phys,Physician,"Professional, education and public service",2231 H,"2231 H Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+439,lab,Laborer,"Industrial, construction and trades",220 V,"220 V Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+440,tailor,Tailor,"Retail, hospitality and personal services",1314 O,"1314 O Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+441,salsn,Salesman,"Retail, hospitality and personal services",1516 K,"1516 K Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+442,musician,Musician,"Professional, education and public service",501 N,"501 N Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+443,asst sec,Assistant secretary,"Clerical, finance and management",1314 9th,"1314 9th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+444,painter,Painter,"Industrial, construction and trades",1517 23d,"1517 23rd Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+445,tel opr,Telephone operator,"Clerical, finance and management",1516 K,"1516 K Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+446,clk,Clerk,"Clerical, finance and management",1629B 20th,"1629B 20th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+447,seams,seams,Other or uncertain,1629B 20th,"1629B 20th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,Occupation interpretation needs review; House number suffix retained; may need fallback
+448,driver,Driver,Transportation and logistics,1405A 9th,"1405A 9th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,House number suffix retained; may need fallback
+449,driver,Driver,Transportation and logistics,519 Q,"519 Q Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+450,grocer,Grocer,"Retail, hospitality and personal services",5320 Folsom boul,"5320 Folsom Boulevard, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+451,brklyr,Bricklayer,"Industrial, construction and trades",413 7th,"413 7th Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,
+452,lab,Laborer,"Industrial, construction and trades",115 I,"115 I Street, Sacramento, California, USA",Sacramento,1920,15,,,not attempted,candidate,not manually verified,

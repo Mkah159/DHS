@@ -1,0 +1,453 @@
+﻿id,occupation_raw,address_raw,city,year,source_page,verification_status
+001,watchmkr,521 P,Sacramento,1920,10,needs manual verification
+002,clk,711½ P,Sacramento,1920,10,needs manual verification
+003,lab,222 P,Sacramento,1920,10,needs manual verification
+004,salsn,2767 Portola way,Sacramento,1920,10,needs manual verification
+005,bottler,1010 V,Sacramento,1920,10,needs manual verification
+006,cigars,1099½ 23d,Sacramento,1920,10,needs manual verification
+007,boilermkr,2151 2d av,Sacramento,1920,10,needs manual verification
+008,lab,rear 715 P,Sacramento,1920,10,needs manual verification
+009,lab,rear 715 P,Sacramento,1920,10,needs manual verification
+010,fireman,2221 33d,Sacramento,1920,10,needs manual verification
+011,2d hd gds,514 O,Sacramento,1920,10,needs manual verification
+012,clk,1031 H,Sacramento,1920,10,needs manual verification
+013,stngr,1322 P,Sacramento,1920,10,needs manual verification
+014,clk,1322 P,Sacramento,1920,10,needs manual verification
+015,peddler,1322 P,Sacramento,1920,10,needs manual verification
+016,clk,1322 P,Sacramento,1920,10,needs manual verification
+017,elec,3208 2d av,Sacramento,1920,10,needs manual verification
+018,bond broker,805 K,Sacramento,1920,10,needs manual verification
+019,tchr,3208 2d av,Sacramento,1920,10,needs manual verification
+020,clk,620 30th,Sacramento,1920,10,needs manual verification
+021,mgr,620 30th,Sacramento,1920,10,needs manual verification
+022,clk,620 30th,Sacramento,1920,10,needs manual verification
+023,waiter,1021 10th,Sacramento,1920,10,needs manual verification
+024,lab,216 Q,Sacramento,1920,10,needs manual verification
+025,cupola tndr,1614 W,Sacramento,1920,10,needs manual verification
+026,colr,2210 W,Sacramento,1920,10,needs manual verification
+027,tel opr,1426 H,Sacramento,1920,10,needs manual verification
+028,salsn,1974 35th,Sacramento,1920,10,needs manual verification
+029,finisher,518 N,Sacramento,1920,10,needs manual verification
+030,clk,1237C G,Sacramento,1920,10,needs manual verification
+031,mach,3123 Santa Cruz way,Sacramento,1920,10,needs manual verification
+032,clk,1237C G,Sacramento,1920,10,needs manual verification
+033,elec,2024 Burnett Way,Sacramento,1920,10,needs manual verification
+034,driver,2024 Burnett Way,Sacramento,1920,10,needs manual verification
+035,tel opr,2024 Burnett way,Sacramento,1920,10,needs manual verification
+036,lab,621 9th,Sacramento,1920,10,needs manual verification
+037,lab,516 R,Sacramento,1920,10,needs manual verification
+038,lab,818 L,Sacramento,1920,10,needs manual verification
+039,lab,rear 420 Q,Sacramento,1920,10,needs manual verification
+040,driver,1929 E,Sacramento,1920,10,needs manual verification
+041,lab,1521 8th,Sacramento,1920,10,needs manual verification
+042,barber,1007 I,Sacramento,1920,10,needs manual verification
+043,smstrs,905 P,Sacramento,1920,10,needs manual verification
+044,clk,1420C 22d,Sacramento,1920,10,needs manual verification
+045,butcher,714 L,Sacramento,1920,10,needs manual verification
+046,reporter,2727 M,Sacramento,1920,10,needs manual verification
+047,trust officer,2033 25th,Sacramento,1920,10,needs manual verification
+048,sticker,2704 W,Sacramento,1920,10,needs manual verification
+049,tel opr,1824½ L,Sacramento,1920,10,needs manual verification
+050,tailor,822 17th,Sacramento,1920,10,needs manual verification
+051,City Auditor,2215 M,Sacramento,1920,10,needs manual verification
+052,clk,2927 I,Sacramento,1920,10,needs manual verification
+053,clk,1215 G,Sacramento,1920,10,needs manual verification
+054,vulc,1107½ D,Sacramento,1920,10,needs manual verification
+055,carmn,2765 Stockton boul,Sacramento,1920,10,needs manual verification
+056,carp,1026 15th,Sacramento,1920,10,needs manual verification
+057,draftsman,1612 14th,Sacramento,1920,10,needs manual verification
+058,traffic mngr,1862 4th av,Sacramento,1920,10,needs manual verification
+059,tile setter,2610 I,Sacramento,1920,10,needs manual verification
+060,lab,714 L,Sacramento,1920,10,needs manual verification
+061,watchmkr,2614 I,Sacramento,1920,10,needs manual verification
+062,stockmn,2021 Yale,Sacramento,1920,10,needs manual verification
+063,mach,2115 27th,Sacramento,1920,10,needs manual verification
+064,boxmkr,816 H,Sacramento,1920,10,needs manual verification
+065,telg editor,1504 P,Sacramento,1920,10,needs manual verification
+066,stngr,2915 I,Sacramento,1920,10,needs manual verification
+067,tchr,1420C 22d,Sacramento,1920,10,needs manual verification
+068,lab,1824 3d,Sacramento,1920,10,needs manual verification
+069,lab,229½ N,Sacramento,1920,10,needs manual verification
+070,mech,817 25th,Sacramento,1920,10,needs manual verification
+071,towel supp,2927 I,Sacramento,1920,10,needs manual verification
+072,barber,1116 8th,Sacramento,1920,10,needs manual verification
+073,molder,508 11th,Sacramento,1920,10,needs manual verification
+074,stngr,2927 I,Sacramento,1920,10,needs manual verification
+075,waiter,607 L,Sacramento,1920,10,needs manual verification
+076,blksmth,2111 9th,Sacramento,1920,10,needs manual verification
+077,police,2516 San Fernando Way,Sacramento,1920,11,needs manual verification
+078,police,1120 21st,Sacramento,1920,11,needs manual verification
+079,clk,1120 21st,Sacramento,1920,11,needs manual verification
+080,carp,4923 16th av,Sacramento,1920,11,needs manual verification
+081,miner,1115 I,Sacramento,1920,11,needs manual verification
+082,treas,731 H,Sacramento,1920,11,needs manual verification
+083,porter,1216B O,Sacramento,1920,11,needs manual verification
+084,clk,1216B O,Sacramento,1920,11,needs manual verification
+085,batterymn,1216B O,Sacramento,1920,11,needs manual verification
+086,porter,818½ K,Sacramento,1920,11,needs manual verification
+087,salsn,401C 15th,Sacramento,1920,11,needs manual verification
+088,chemist,2815 21st,Sacramento,1920,11,needs manual verification
+089,phys,2815 21st,Sacramento,1920,11,needs manual verification
+090,agt,2973 Franklin boul,Sacramento,1920,11,needs manual verification
+091,lab,3908 6th av,Sacramento,1920,11,needs manual verification
+092,lab,1616 3d,Sacramento,1920,11,needs manual verification
+093,truck bldr,1317 17th,Sacramento,1920,11,needs manual verification
+094,lab,922 E,Sacramento,1920,11,needs manual verification
+095,lab,1812 6th,Sacramento,1920,11,needs manual verification
+096,stngr,1523 F,Sacramento,1920,11,needs manual verification
+097,folder,903 28th,Sacramento,1920,11,needs manual verification
+098,dep colr,903 28th,Sacramento,1920,11,needs manual verification
+099,spec officer,2019 18th,Sacramento,1920,11,needs manual verification
+100,lab,rear 1125 Q,Sacramento,1920,11,needs manual verification
+101,carp,1516 9th,Sacramento,1920,11,needs manual verification
+102,carp,1516 9th,Sacramento,1920,11,needs manual verification
+103,clk,1516 9th,Sacramento,1920,11,needs manual verification
+104,mach,1116 G,Sacramento,1920,11,needs manual verification
+105,cashr,910 H,Sacramento,1920,11,needs manual verification
+106,watchman,517 M,Sacramento,1920,11,needs manual verification
+107,lab,1920 4th,Sacramento,1920,11,needs manual verification
+108,clk,1215 O,Sacramento,1920,11,needs manual verification
+109,mach,1916 6th,Sacramento,1920,11,needs manual verification
+110,lab,1913 M,Sacramento,1920,11,needs manual verification
+111,lab,1319 17th,Sacramento,1920,11,needs manual verification
+112,farmer,607½ T,Sacramento,1920,11,needs manual verification
+113,mach,1808 7th,Sacramento,1920,11,needs manual verification
+114,supt,325 19th,Sacramento,1920,11,needs manual verification
+115,lab,2724 Santa Clara way,Sacramento,1920,11,needs manual verification
+116,dentist,2858 2d av,Sacramento,1920,11,needs manual verification
+117,mech,3021 W,Sacramento,1920,11,needs manual verification
+118,carp,2607 28th,Sacramento,1920,11,needs manual verification
+119,mech,2607 28th,Sacramento,1920,11,needs manual verification
+120,trav aud,709 22d,Sacramento,1920,11,needs manual verification
+121,driver,704 15th,Sacramento,1920,11,needs manual verification
+122,lab,3042 Marshall way,Sacramento,1920,11,needs manual verification
+123,cementwkr,815 7th,Sacramento,1920,11,needs manual verification
+124,civ eng,2109½ J,Sacramento,1920,11,needs manual verification
+125,cabtmkr,2513 I,Sacramento,1920,11,needs manual verification
+126,poultryman,1863 65th,Sacramento,1920,11,needs manual verification
+127,lab,1221 8th,Sacramento,1920,11,needs manual verification
+128,priv stenogr,1314 H,Sacramento,1920,11,needs manual verification
+129,lab,1119 F,Sacramento,1920,11,needs manual verification
+130,clk,1119 F,Sacramento,1920,11,needs manual verification
+131,plasterer,3540 Folsom boul,Sacramento,1920,11,needs manual verification
+132,welder,1807 O,Sacramento,1920,11,needs manual verification
+133,lab,1716 M,Sacramento,1920,11,needs manual verification
+134,tinsmith,2717 Santa Clara way,Sacramento,1920,11,needs manual verification
+135,lab,1616 E,Sacramento,1920,11,needs manual verification
+136,porter,2017 H,Sacramento,1920,11,needs manual verification
+137,carp,3350 Y,Sacramento,1920,11,needs manual verification
+138,clk,1229A O,Sacramento,1920,11,needs manual verification
+139,janitor,501½ M,Sacramento,1920,11,needs manual verification
+140,janitor,501½ M,Sacramento,1920,11,needs manual verification
+141,meats,501½ M,Sacramento,1920,11,needs manual verification
+142,lab,116 K,Sacramento,1920,11,needs manual verification
+143,clk,1210 O,Sacramento,1920,11,needs manual verification
+144,groceteria,1210 O,Sacramento,1920,11,needs manual verification
+145,dep Co Assessor,135 La Purissima way,Sacramento,1920,11,needs manual verification
+146,mach,1701 29th,Sacramento,1920,11,needs manual verification
+147,salsn,301 25th,Sacramento,1920,11,needs manual verification
+148,embalmer,1400 K,Sacramento,1920,11,needs manual verification
+149,brkmn,2218 H,Sacramento,1920,11,needs manual verification
+150,musician,2218 H,Sacramento,1920,11,needs manual verification
+151,bkpr,1529 K,Sacramento,1920,11,needs manual verification
+152,clk,1529 K,Sacramento,1920,11,needs manual verification
+153,lab,1606 48th,Sacramento,1920,12,needs manual verification
+154,lab,1114 P,Sacramento,1920,12,needs manual verification
+155,farmer,2237 33d,Sacramento,1920,12,needs manual verification
+156,eng,616 14th,Sacramento,1920,12,needs manual verification
+157,janitor,1409½ E,Sacramento,1920,12,needs manual verification
+158,clk,2551 30th,Sacramento,1920,12,needs manual verification
+159,teller,727 8th,Sacramento,1920,12,needs manual verification
+160,clk,1416 17th,Sacramento,1920,12,needs manual verification
+161,porter,1416 17th,Sacramento,1920,12,needs manual verification
+162,clk,1416 17th,Sacramento,1920,12,needs manual verification
+163,tel opr,1715 X,Sacramento,1920,12,needs manual verification
+164,carman,2909 35th,Sacramento,1920,12,needs manual verification
+165,clk,1301 2d,Sacramento,1920,12,needs manual verification
+166,clk,3161 Y,Sacramento,1920,12,needs manual verification
+167,lab,1619½ D,Sacramento,1920,12,needs manual verification
+168,dentist,2204 P,Sacramento,1920,12,needs manual verification
+169,clk,731 I,Sacramento,1920,12,needs manual verification
+170,lab,rear 810 Q,Sacramento,1920,12,needs manual verification
+171,clk,2727 N,Sacramento,1920,12,needs manual verification
+172,clk,2727 N,Sacramento,1920,12,needs manual verification
+173,elec insptr,3252 2d av,Sacramento,1920,12,needs manual verification
+174,stenogr,1424 G,Sacramento,1920,12,needs manual verification
+175,tchr,1510 22d,Sacramento,1920,12,needs manual verification
+176,mach,515 30th,Sacramento,1920,12,needs manual verification
+177,tchr,719 10th,Sacramento,1920,12,needs manual verification
+178,clk,2007 J,Sacramento,1920,12,needs manual verification
+179,nurse,1016 19th,Sacramento,1920,12,needs manual verification
+180,clk,814B 11th,Sacramento,1920,12,needs manual verification
+181,molder,1526 F,Sacramento,1920,12,needs manual verification
+182,opr,826 H,Sacramento,1920,12,needs manual verification
+183,bkpr,2112 N,Sacramento,1920,12,needs manual verification
+184,opr,826 H,Sacramento,1920,12,needs manual verification
+185,stenogr,1910 I,Sacramento,1920,12,needs manual verification
+186,waiter,rear 403 O,Sacramento,1920,12,needs manual verification
+187,mach,1915 M,Sacramento,1920,12,needs manual verification
+188,bkpr,814B 11th,Sacramento,1920,12,needs manual verification
+189,janitor,1018 G,Sacramento,1920,12,needs manual verification
+190,cigars,1724 H,Sacramento,1920,12,needs manual verification
+191,farmer,2112 N,Sacramento,1920,12,needs manual verification
+192,lab,726 16th,Sacramento,1920,12,needs manual verification
+193,driver,3339 3d av,Sacramento,1920,12,needs manual verification
+194,master mariner,3327 3d av,Sacramento,1920,12,needs manual verification
+195,brklyr,3908 J,Sacramento,1920,12,needs manual verification
+196,salsn,3241 U,Sacramento,1920,12,needs manual verification
+197,hoseman,1417 12th,Sacramento,1920,12,needs manual verification
+198,salsn,3908 J,Sacramento,1920,12,needs manual verification
+199,plumber,1526 F,Sacramento,1920,12,needs manual verification
+200,pharm,1510 10th,Sacramento,1920,12,needs manual verification
+201,boiltmkr,1425 Q,Sacramento,1920,12,needs manual verification
+202,bkpr,1509 I,Sacramento,1920,12,needs manual verification
+203,ironwkr,2403 V,Sacramento,1920,12,needs manual verification
+204,lab,726 16th,Sacramento,1920,12,needs manual verification
+205,lab,316½ K,Sacramento,1920,12,needs manual verification
+206,lab,901 8th,Sacramento,1920,12,needs manual verification
+207,emp sec,4620 McKinley boul,Sacramento,1920,12,needs manual verification
+208,nurse,1005 F,Sacramento,1920,12,needs manual verification
+209,clk,1701 W,Sacramento,1920,12,needs manual verification
+210,switch tndr,608 Q,Sacramento,1920,12,needs manual verification
+211,clk,2403 V,Sacramento,1920,12,needs manual verification
+212,mach,3501 6th av,Sacramento,1920,12,needs manual verification
+213,lab,2834 31st,Sacramento,1920,12,needs manual verification
+214,machhd,1631 J,Sacramento,1920,12,needs manual verification
+215,eng,1945 2d av,Sacramento,1920,12,needs manual verification
+216,mach,1945 2d av,Sacramento,1920,12,needs manual verification
+217,clk,1945 2d av,Sacramento,1920,12,needs manual verification
+218,clk,2752 Santa Clara way,Sacramento,1920,12,needs manual verification
+219,millman,2752 Santa Clara way,Sacramento,1920,12,needs manual verification
+220,opr,715 8th,Sacramento,1920,12,needs manual verification
+221,painter,1408 7th,Sacramento,1920,12,needs manual verification
+222,lab,1715½ 18th,Sacramento,1920,12,needs manual verification
+223,motor car supt,1520 20th,Sacramento,1920,12,needs manual verification
+224,heater,4059 4th av,Sacramento,1920,12,needs manual verification
+225,tailor,1301 L,Sacramento,1920,12,needs manual verification
+226,stenogr,1115 L,Sacramento,1920,13,needs manual verification
+227,carp,1212 D,Sacramento,1920,13,needs manual verification
+228,lino opr,1620 34th,Sacramento,1920,13,needs manual verification
+229,carp,725 G,Sacramento,1920,13,needs manual verification
+230,lab,rear 315 N,Sacramento,1920,13,needs manual verification
+231,lab,320 T,Sacramento,1920,13,needs manual verification
+232,carp,2107 3d,Sacramento,1920,13,needs manual verification
+233,meats,320 T,Sacramento,1920,13,needs manual verification
+234,mech,2007 J,Sacramento,1920,13,needs manual verification
+235,Med Exam-iners,1710 12th,Sacramento,1920,13,needs manual verification
+236,lab,1007 E,Sacramento,1920,13,needs manual verification
+237,lab,404 O,Sacramento,1920,13,needs manual verification
+238,chf clk,1103 O,Sacramento,1920,13,needs manual verification
+239,waiter,1522 5th,Sacramento,1920,13,needs manual verification
+240,lab,610 4th Brodk,Sacramento,1920,13,needs manual verification
+241,lab,rear 1720 Q,Sacramento,1920,13,needs manual verification
+242,farmer,807 S,Sacramento,1920,13,needs manual verification
+243,barber,326½ O,Sacramento,1920,13,needs manual verification
+244,foreman,1730 9th,Sacramento,1920,13,needs manual verification
+245,lab,1306 6th,Sacramento,1920,13,needs manual verification
+246,lab,1306 6th,Sacramento,1920,13,needs manual verification
+247,County Supervisor,1501 F,Sacramento,1920,13,needs manual verification
+248,carp,614 N,Sacramento,1920,13,needs manual verification
+249,foreman,2925 Sacto boul,Sacramento,1920,13,needs manual verification
+250,bkr,2530 T,Sacramento,1920,13,needs manual verification
+251,l grocer,421 E,Sacramento,1920,13,needs manual verification
+252,brewer,2504 S,Sacramento,1920,13,needs manual verification
+253,lab,324 N,Sacramento,1920,13,needs manual verification
+254,hoseman,3410 3d av,Sacramento,1920,13,needs manual verification
+255,lab,rear 321 N,Sacramento,1920,13,needs manual verification
+256,lab,681 9th,Sacramento,1920,13,needs manual verification
+257,carp,1430 H,Sacramento,1920,13,needs manual verification
+258,typist,1430 H,Sacramento,1920,13,needs manual verification
+259,farmer,1815 I,Sacramento,1920,13,needs manual verification
+260,mach,3516 7th av,Sacramento,1920,13,needs manual verification
+261,lab,910 14th,Sacramento,1920,13,needs manual verification
+262,coffee parlor,316½ K,Sacramento,1920,13,needs manual verification
+263,clk,709 9th,Sacramento,1920,13,needs manual verification
+264,clk,709 9th,Sacramento,1920,13,needs manual verification
+265,2d hd gds,1014½ 3d,Sacramento,1920,13,needs manual verification
+266,meat ctr,501½ M,Sacramento,1920,13,needs manual verification
+267,mason,1531 7th,Sacramento,1920,13,needs manual verification
+268,molder,3011 G,Sacramento,1920,13,needs manual verification
+269,foreman,3011 G,Sacramento,1920,13,needs manual verification
+270,molder,2609 K,Sacramento,1920,13,needs manual verification
+271,mach,3019 G,Sacramento,1920,13,needs manual verification
+272,mach,1114 E,Sacramento,1920,13,needs manual verification
+273,carp,3985 3d av,Sacramento,1920,13,needs manual verification
+274,pres,2102 H,Sacramento,1920,13,needs manual verification
+275,switchman,530 10th,Sacramento,1920,13,needs manual verification
+276,lab,1910 N,Sacramento,1920,13,needs manual verification
+277,vulc,924 12th,Sacramento,1920,13,needs manual verification
+278,planing mill rear,1910 N,Sacramento,1920,13,needs manual verification
+279,car bldr,3008 F,Sacramento,1920,13,needs manual verification
+280,repr,3418 1st av,Sacramento,1920,13,needs manual verification
+281,nurse,601 10th,Sacramento,1920,13,needs manual verification
+282,auto repr,2916 N,Sacramento,1920,13,needs manual verification
+283,painter,1711 T,Sacramento,1920,13,needs manual verification
+284,painter,3271 8th av,Sacramento,1920,13,needs manual verification
+285,clk,508½ Calif,Sacramento,1920,13,needs manual verification
+286,clk,3901 2d av,Sacramento,1920,13,needs manual verification
+287,clk,1014 41st,Sacramento,1920,14,needs manual verification
+288,bkpr,1917 20th,Sacramento,1920,14,needs manual verification
+289,paper ctr,1208 18th,Sacramento,1920,14,needs manual verification
+290,clk,316½ K,Sacramento,1920,14,needs manual verification
+291,mech,2624 35th,Sacramento,1920,14,needs manual verification
+292,Chief S F D,811 27th,Sacramento,1920,14,needs manual verification
+293,carp,1621 L,Sacramento,1920,14,needs manual verification
+294,lab,322½ Q,Sacramento,1920,14,needs manual verification
+295,dressmkr,816 H,Sacramento,1920,14,needs manual verification
+296,stenogr,1827½ T,Sacramento,1920,14,needs manual verification
+297,hostler,2916 N,Sacramento,1920,14,needs manual verification
+298,plumber,711 7th,Sacramento,1920,14,needs manual verification
+299,lab,608 2d Brodk,Sacramento,1920,14,needs manual verification
+300,chauf,2100 K,Sacramento,1920,14,needs manual verification
+301,lab,2916 N,Sacramento,1920,14,needs manual verification
+302,boilermkr,1238 G,Sacramento,1920,14,needs manual verification
+303,stenogr,714 11th,Sacramento,1920,14,needs manual verification
+304,stenogr,2626 Franklin boul,Sacramento,1920,14,needs manual verification
+305,mach,3404 1st,Sacramento,1920,14,needs manual verification
+306,bkpr,1730 T,Sacramento,1920,14,needs manual verification
+307,tchr,1807 K,Sacramento,1920,14,needs manual verification
+308,mech,4101 V,Sacramento,1920,14,needs manual verification
+309,lab,517 M,Sacramento,1920,14,needs manual verification
+310,bkpr,1910 N,Sacramento,1920,14,needs manual verification
+311,cond,1704½ F,Sacramento,1920,14,needs manual verification
+312,elec opr,1305½ G,Sacramento,1920,14,needs manual verification
+313,fruit buyer,2921 Sacto boul,Sacramento,1920,14,needs manual verification
+314,clk,1814 X,Sacramento,1920,14,needs manual verification
+315,blksmith,2940 34th,Sacramento,1920,14,needs manual verification
+316,clk,221 J,Sacramento,1920,14,needs manual verification
+317,lab,613 N,Sacramento,1920,14,needs manual verification
+318,peddler,309½ Q,Sacramento,1920,14,needs manual verification
+319,carmn,708½ K,Sacramento,1920,14,needs manual verification
+320,clk,708½ K,Sacramento,1920,14,needs manual verification
+321,painter,905 H,Sacramento,1920,14,needs manual verification
+322,salsn,2401 14th,Sacramento,1920,14,needs manual verification
+323,foreman,916 E,Sacramento,1920,14,needs manual verification
+324,car bldr,1905 L,Sacramento,1920,14,needs manual verification
+325,mach,1016 N,Sacramento,1920,14,needs manual verification
+326,gen agt,1325 H,Sacramento,1920,14,needs manual verification
+327,mach,1905 L,Sacramento,1920,14,needs manual verification
+328,cashr,2101 H,Sacramento,1920,14,needs manual verification
+329,lab,1704½ F,Sacramento,1920,14,needs manual verification
+330,car repr,3736 43d,Sacramento,1920,14,needs manual verification
+331,painter,714 11th,Sacramento,1920,14,needs manual verification
+332,clk,3341 10th,Sacramento,1920,14,needs manual verification
+333,tchr,1718 M,Sacramento,1920,14,needs manual verification
+334,carp,4128 Catala way,Sacramento,1920,14,needs manual verification
+335,painter,515 13th,Sacramento,1920,14,needs manual verification
+336,soft drinks,1010 P,Sacramento,1920,14,needs manual verification
+337,lndrywkr,1627 11th,Sacramento,1920,14,needs manual verification
+338,nurse,601 10th,Sacramento,1920,14,needs manual verification
+339,seams,1627 11th,Sacramento,1920,14,needs manual verification
+340,stenogr,1550 39th,Sacramento,1920,14,needs manual verification
+341,lndrywkr,1627 11th,Sacramento,1920,14,needs manual verification
+342,lab,2534 31st,Sacramento,1920,14,needs manual verification
+343,lab,2534 31st,Sacramento,1920,14,needs manual verification
+344,lab,1919 I,Sacramento,1920,14,needs manual verification
+345,lawyer,1807 K,Sacramento,1920,14,needs manual verification
+346,foreman,3806 7th av,Sacramento,1920,14,needs manual verification
+347,stenogr,2921 Sacto boul,Sacramento,1920,14,needs manual verification
+348,grocer,5200 Folsom boul,Sacramento,1920,14,needs manual verification
+349,lab,718 8th,Sacramento,1920,14,needs manual verification
+350,clk,905 P,Sacramento,1920,14,needs manual verification
+351,eng,2940 34th,Sacramento,1920,14,needs manual verification
+352,salsn,2112 T,Sacramento,1920,14,needs manual verification
+353,tchr,811 27th,Sacramento,1920,14,needs manual verification
+354,elec opr,515 13th,Sacramento,1920,14,needs manual verification
+355,stenogr,5200 Folsom boul,Sacramento,1920,14,needs manual verification
+356,collarmkr,404 19th,Sacramento,1920,14,needs manual verification
+357,lab,308½ 10th,Sacramento,1920,14,needs manual verification
+358,mach,601 10th,Sacramento,1920,14,needs manual verification
+359,riveter,2000 N,Sacramento,1920,14,needs manual verification
+360,teller,2518 U,Sacramento,1920,14,needs manual verification
+361,lab,1906 O,Sacramento,1920,14,needs manual verification
+362,metalwkr,1401 P,Sacramento,1920,14,needs manual verification
+363,car repr,1515 5th,Sacramento,1920,14,needs manual verification
+364,driver,821 E,Sacramento,1920,14,needs manual verification
+365,lab,2905 N,Sacramento,1920,14,needs manual verification
+366,lab,1410 2d,Sacramento,1920,14,needs manual verification
+367,driver,425½ O,Sacramento,1920,14,needs manual verification
+368,asst,1312B I,Sacramento,1920,14,needs manual verification
+369,lab,318 O,Sacramento,1920,14,needs manual verification
+370,driver,3929 Y,Sacramento,1920,14,needs manual verification
+371,entertainer,708½ K,Sacramento,1920,14,needs manual verification
+372,shoemkr,1422 14th,Sacramento,1920,14,needs manual verification
+373,watchmkr,1201 L,Sacramento,1920,14,needs manual verification
+374,register,322 21st,Sacramento,1920,14,needs manual verification
+375,buffer,711 O,Sacramento,1920,14,needs manual verification
+376,clk,628 7th,Sacramento,1920,14,needs manual verification
+377,sec,2415 30th,Sacramento,1920,14,needs manual verification
+378,foreman,2180 3d av,Sacramento,1920,14,needs manual verification
+379,lab,2180 3d av,Sacramento,1920,14,needs manual verification
+380,lab,727 I,Sacramento,1920,14,needs manual verification
+381,clk,322 21st,Sacramento,1920,15,needs manual verification
+382,tchr,2130 P,Sacramento,1920,15,needs manual verification
+383,cook,503½ K,Sacramento,1920,15,needs manual verification
+384,lab,1213 T,Sacramento,1920,15,needs manual verification
+385,restaurant,1624 K,Sacramento,1920,15,needs manual verification
+386,lab,2110 6th,Sacramento,1920,15,needs manual verification
+387,lab,rear 608 P,Sacramento,1920,15,needs manual verification
+388,auto trmr,2569 27th,Sacramento,1920,15,needs manual verification
+389,clk,4942 11th av,Sacramento,1920,15,needs manual verification
+390,emp,4942 11th av,Sacramento,1920,15,needs manual verification
+391,lab,4942 11th av,Sacramento,1920,15,needs manual verification
+392,baker,2020 J,Sacramento,1920,15,needs manual verification
+393,printer,1109½ L,Sacramento,1920,15,needs manual verification
+394,brkmn,1016½ 5th,Sacramento,1920,15,needs manual verification
+395,whsemn,809 M,Sacramento,1920,15,needs manual verification
+396,musician,809 M,Sacramento,1920,15,needs manual verification
+397,clk,2100 I,Sacramento,1920,15,needs manual verification
+398,stockman,2301 O,Sacramento,1920,15,needs manual verification
+399,carp,425½ O,Sacramento,1920,15,needs manual verification
+400,driver,2025 O,Sacramento,1920,15,needs manual verification
+401,tchr,908½ K,Sacramento,1920,15,needs manual verification
+402,lab,715 P,Sacramento,1920,15,needs manual verification
+403,writer,1012 6th,Sacramento,1920,15,needs manual verification
+404,lab,rear 321 N,Sacramento,1920,15,needs manual verification
+405,clk,5829 Folsom boul,Sacramento,1920,15,needs manual verification
+406,porter,1415 19th,Sacramento,1920,15,needs manual verification
+407,boilermkr,321 U,Sacramento,1920,15,needs manual verification
+408,lab,1211 G,Sacramento,1920,15,needs manual verification
+409,lab,1329 5th,Sacramento,1920,15,needs manual verification
+410,lab,726 P,Sacramento,1920,15,needs manual verification
+411,clk,1329 5th,Sacramento,1920,15,needs manual verification
+412,lab,1329 5th,Sacramento,1920,15,needs manual verification
+413,lab,1329 5th,Sacramento,1920,15,needs manual verification
+414,lab,1615 R,Sacramento,1920,15,needs manual verification
+415,switchman,1017 29th,Sacramento,1920,15,needs manual verification
+416,mngr,2630 O,Sacramento,1920,15,needs manual verification
+417,driver,2305 4th,Sacramento,1920,15,needs manual verification
+418,printer,528½ J,Sacramento,1920,15,needs manual verification
+419,clk,310 24th,Sacramento,1920,15,needs manual verification
+420,bkpr,615 12th,Sacramento,1920,15,needs manual verification
+421,trmr,1021 10th,Sacramento,1920,15,needs manual verification
+422,mach,516 15th,Sacramento,1920,15,needs manual verification
+423,eng,1421 10th,Sacramento,1920,15,needs manual verification
+424,salsn,1421 10th,Sacramento,1920,15,needs manual verification
+425,pur agt,2516 N,Sacramento,1920,15,needs manual verification
+426,bkpr,1622 F,Sacramento,1920,15,needs manual verification
+427,clk,1421 10th,Sacramento,1920,15,needs manual verification
+428,clk,1223 27th,Sacramento,1920,15,needs manual verification
+429,salsn,1421 10th,Sacramento,1920,15,needs manual verification
+430,clk,1622 F,Sacramento,1920,15,needs manual verification
+431,watchmkr,1011A F,Sacramento,1920,15,needs manual verification
+432,watchman,1623½ Q,Sacramento,1920,15,needs manual verification
+433,mach,1015 23d,Sacramento,1920,15,needs manual verification
+434,eng,2611 41st,Sacramento,1920,15,needs manual verification
+435,clk,1606½ J,Sacramento,1920,15,needs manual verification
+436,lab,1606½ J,Sacramento,1920,15,needs manual verification
+437,rancher,1410 8th,Sacramento,1920,15,needs manual verification
+438,phys,2231 H,Sacramento,1920,15,needs manual verification
+439,lab,220 V,Sacramento,1920,15,needs manual verification
+440,tailor,1314 O,Sacramento,1920,15,needs manual verification
+441,salsn,1516 K,Sacramento,1920,15,needs manual verification
+442,musician,501 N,Sacramento,1920,15,needs manual verification
+443,asst sec,1314 9th,Sacramento,1920,15,needs manual verification
+444,painter,1517 23d,Sacramento,1920,15,needs manual verification
+445,tel opr,1516 K,Sacramento,1920,15,needs manual verification
+446,clk,1629B 20th,Sacramento,1920,15,needs manual verification
+447,seams,1629B 20th,Sacramento,1920,15,needs manual verification
+448,driver,1405A 9th,Sacramento,1920,15,needs manual verification
+449,driver,519 Q,Sacramento,1920,15,needs manual verification
+450,grocer,5320 Folsom boul,Sacramento,1920,15,needs manual verification
+451,brklyr,413 7th,Sacramento,1920,15,needs manual verification
+452,lab,115 I,Sacramento,1920,15,needs manual verification
