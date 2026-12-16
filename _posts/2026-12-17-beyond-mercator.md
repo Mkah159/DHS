@@ -9,9 +9,9 @@ tags: [GeoNames, cartography, spatial humanities, AI]
 
 ## Introduction
 
-During Mohamed's oral examination, he discussed with Professor Wrisley why Russia looks especially large on Mercator maps. This discussion inspired our research question: **How does Web Mercator change the apparent geographical distribution of Russian settlements compared with an equal-area projection, and how can interactive mapping make these differences more visible?**
+During my oral examination, I discussed with Professor Wrisley why Russia appears especially large on Mercator maps. This conversation inspired the research question that Ahmed and I decided to explore together: **How does Web Mercator change the apparent geographical distribution of Russian settlements compared with an equal-area projection, and how can interactive mapping make these differences more visible?**
 
-On September 4, 2026, the UN General Assembly adopted its *Correct the Map* resolution, encouraging more equitable geographic area representations, particularly for Africa ([United Nations 2026a](https://mandates.un.org/mandate/A/RES/80/307)). Mohamed's initial recollection was that Russia had opposed the change because Mercator makes the country look larger. However, checking the official meeting transcript showed that Russia voted in favor and recognized the problem of distorted relative areas ([United Nations 2026b](https://transcripts.un.org/en/ga/80/114?t=1717)). This correction showed why verification matters.
+On September 4, 2026, the UN General Assembly adopted its *Correct the Map* resolution, encouraging more equitable geographic area representations, particularly for Africa ([United Nations 2026a](https://mandates.un.org/mandate/A/RES/80/307)). I initially believed that Russia had opposed the change because Mercator makes the country look larger. However, checking the official meeting transcript showed that Russia voted in favor and recognized the problem of distorted relative areas ([United Nations 2026b](https://transcripts.un.org/en/ga/80/114?t=1717)). This correction showed why verification matters.
 
 Our project uses GeoNames and AI-assisted coding to demonstrate a cartographic mechanism, rather than measure political attitudes.
 
@@ -23,7 +23,7 @@ By comparison, Equal Earth was designed to retain relative geographic areas whil
 
 After developing the first working version, we compared it with the course's example maps of [Indian toponymic suffixes](https://djwrisley.github.io/DHS/assets/maps/india_toponymic_suffixes.html) and the [UAE topographic lexicon](https://djwrisley.github.io/DHS/assets/maps/uae_topographic_lexicon_swipe_map.html). ChatGPT inspected their source code. India's map has ten toggleable layers, population-based markers, a legend and popups. All layers start visible, and expanded controls may crowd small screens. There is no dedicated place-name search. The UAE map uses a swipe divider to compare water-related and landform-related names, with category filters and detailed popups. Its fixed-width sidebar raises a mobile-layout concern, and although the divider supports mouse and touch events, the inspected code does not implement keyboard operation for it. These are code observations, not completed accessibility tests.
 
-As part of our project, Mohamed submitted a common critique prompt to Gemini and Claude, asking them to assess responsiveness, visual clarity, searchability, popups, filtering and accessibility and distinguish evidence from uncertainty. Gemini could retrieve only flattened text for the UAE map and could not access the India map. Claude obtained limited text for both. Both identified the UAE map's useful labels and controls, raised search and keyboard-accessibility concerns, and acknowledged that rendered behavior was not verified. ChatGPT's source inspection provided more specific evidence about category controls, popups, fixed sidebar width and missing divider keyboard handlers. The comparison was valuable because access to a page, source code and runtime behavior are different forms of evidence; agreement among models alone is not validation. A follow-up improvement would be an accessible settlement table as an alternative to interacting with markers.
+As part of our project, I submitted a common critique prompt to Gemini and Claude, asking them to assess responsiveness, visual clarity, searchability, popups, filtering and accessibility and distinguish evidence from uncertainty. Gemini could retrieve only flattened text for the UAE map and could not access the India map. Claude obtained limited text for both. Both identified the UAE map's useful labels and controls, raised search and keyboard-accessibility concerns, and acknowledged that rendered behavior was not verified. ChatGPT's source inspection provided more specific evidence about category controls, popups, fixed sidebar width and missing divider keyboard handlers. The comparison was valuable because access to a page, source code and runtime behavior are different forms of evidence; agreement among models alone is not validation. A follow-up improvement would be an accessible settlement table as an alternative to interacting with markers.
 
 [Comparison of LLM critiques]({{ '/assets/a4/llm-comparison.md' | relative_url }}).
 
@@ -69,25 +69,25 @@ To make the distortion easier to isolate, our map includes four red test polygon
 
 ![The two projections with settlement markers hidden and four geographic test circles]({{ '/assets/a4/figure2-test-circles.png' | relative_url }})
 
-*Figure 2. Screenshot taken by Mohamed in Edge with settlement markers hidden. The identical geographic-area test circles illustrate how Mercator enlarges northern areas.*
+*Figure 2. Our screenshot from Microsoft Edge with settlement markers hidden. The identical geographic-area test circles illustrate how Mercator enlarges northern areas.*
 
 Settlement records illustrate the distortion. The selected dataset has a median local Mercator area factor of 2.97. Moscow's factor is approximately 3.16, Saint Petersburg's is 3.99, and Dikson's is 12.41. These values describe local scale and should not be interpreted as an enlargement factor for each city's administrative area.
 
 ![Filtered comparison displaying the seven settlement records at or above 70 degrees north]({{ '/assets/a4/figure3-northern-settlements.png' | relative_url }})
 
-*Figure 3. Screenshot taken by Mohamed showing the seven records with reported population of at least 1,000 at or above 70°N. The filter does not represent every populated location in Arctic Russia.*
+*Figure 3. Our screenshot showing the seven records with reported population of at least 1,000 at or above 70°N. The filter does not represent every populated location in Arctic Russia.*
 
 Both panels show the same seven northern records; Mercator exaggerates their surroundings. The comparison illustrates how maps may influence spatial interpretation without establishing an effect on political opinions.
 
 ## Prompting and iterative development
 
-Mohamed's starting request to ChatGPT connected the oral exam to the assignment:
+My starting request to ChatGPT connected the oral exam to the assignment:
 
 ```text
 I wanted to mention that during my oral exam the professor mentioned that if I planned on completing assignment 4 I could use like a mercator map of the un of russia in like google earth since we were talking about mercator maps and kept going in depth so I wanted to know if we could work on that
 ```
 
-The initial request communicated a topic but not specific data or design. After Mohamed accepted the approach and threshold, ChatGPT drafted the following directive (AI-authored and approved in conversation, excerpted here):
+The initial request communicated a topic but not specific data or design. After I accepted the approach and threshold, ChatGPT drafted the following directive (AI-authored and approved in conversation, excerpted here):
 
 ```text
 Act as a spatial humanities developer and web cartographer. Using the verified RU GeoNames dump, construct a self-contained interactive Leaflet-based visualization comparing Web Mercator and Equal Earth. Use a single, documented set of Russian populated-place records with identical symbol sizes and categories across both maps. Let users filter by recorded population and latitude and select a place to see its name, GeoNames ID, population value, coordinates and approximate spherical Mercator local areal scale factor. Explain that the factor is not a city-area measurement. Keep the map views comparable, handle the antimeridian, include an informative legend and source attribution, and do not suggest any political position that is unsupported by verified evidence.
@@ -95,17 +95,17 @@ Act as a spatial humanities developer and web cartographer. Using the verified R
 
 This aligns with the assignment's discussion of Ian Muehlenhaus's *Prompt Cartography*: a cartographer articulates design intent and evaluates the result ([Wrisley 2026](https://djwrisley.github.io/DHS/blog/AI-and-spatial-humanities/)). The AI chose technical details such as projection functions, code structure, and the visual palette. We did not independently author the code.
 
-The first version failed when Mohamed opened it in Microsoft Edge. The surrounding interface loaded, but both map panels were empty. He sent a screenshot to ChatGPT and followed its request to inspect the browser console.
+The first version failed when I opened it in Microsoft Edge. The surrounding interface loaded, but both map panels were empty. I sent a screenshot to ChatGPT and followed its request to inspect the browser console.
 
 ![Edge developer console displaying the location declaration syntax error]({{ '/assets/a4/figure4-debugging.png' | relative_url }})
 
-*Figure 4. Initial map failure and console evidence provided by Mohamed (cropped to remove the browser address bar).*
+*Figure 4. Initial map failure and console evidence from our testing (cropped to remove the browser address bar).*
 
 ```text
 Uncaught SyntaxError: Identifier 'location' has already been declared
 ```
 
-The agent reproduced the failure and determined that a global JavaScript function name conflicted with the browser's existing location property. It renamed the function and placed the application code in its own scope. The revised version added an error message for initialization failures, a settlement visibility toggle, and a smaller initial zoom for narrow screens. Mohamed reopened Version 2 and confirmed that the two maps rendered, the settlement layer could be hidden, and the latitude filter returned seven records.
+The agent reproduced the failure and determined that a global JavaScript function name conflicted with the browser's existing location property. It renamed the function and placed the application code in its own scope. The revised version added an error message for initialization failures, a settlement visibility toggle, and a smaller initial zoom for narrow screens. I reopened Version 2 and confirmed that the two maps rendered, the settlement layer could be hidden, and the latitude filter returned seven records.
 
 This process reflects Gandhi's recommendation to build geospatial workflows incrementally and validate their outputs rather than trusting the initial result ([Gandhi 2026](https://courses.spatialthoughts.com/agentic-coding-geospatial.html)). [Research and prompt log]({{ '/assets/a4/research-and-prompt-log.md' | relative_url }}). The agent checked matching record counts, projection round-trip accuracy and agreement with a published PROJ forward example. The initial failure demonstrates that a plausible interface does not establish a working map.
 
@@ -117,7 +117,7 @@ Interactive map design offers opportunities to make those decisions visible, but
 
 AI accelerates interactive map creation, but human judgment is necessary to interpret data, select meaningful comparisons, correct claims and test results. The UN discussion gives choices about cartographic scale and visibility a political and cultural context, while GeoNames demonstrates their practical effects.
 
-**AI-use disclosure:** ChatGPT assisted in researching sources, exploring and filtering GeoNames, coding and debugging the visualization, organizing the documented prompt sequence, and drafting this text. We completed the assignment as a pair. Mohamed supplied the oral-exam topic, approved the map direction in the documented conversation, tested the map in Edge, provided screenshots, and shared the additional LLM critiques. Ahmed Alharbi is the co-author of this joint assignment. Gemini and Claude supplied additional comparative critiques.
+**AI-use disclosure:** ChatGPT assisted in researching sources, exploring and filtering GeoNames, coding and debugging the visualization, organizing the documented prompt sequence, and drafting this text. Ahmed and I completed the assignment as a pair. I (Mohamed) supplied the oral-exam topic, approved the map direction in the documented conversation, tested the map in Edge, provided screenshots, and shared the additional LLM critiques. The individual experiences in this essay are written from my perspective, while the project and analysis are our joint work. Gemini and Claude supplied additional comparative critiques.
 
 ## References
 
