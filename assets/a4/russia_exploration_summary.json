@@ -1,0 +1,148 @@
+{
+  "total_ru_dump_records": 413139,
+  "feature_class_counts": {
+    "P": 203266,
+    "L": 16639,
+    "H": 122412,
+    "S": 30462,
+    "T": 35807,
+    "A": 3602,
+    "V": 652,
+    "R": 265,
+    "U": 34
+  },
+  "populated_place_codes": {
+    "PPL": 187054,
+    "PPLQ": 10770,
+    "PPLX": 2954,
+    "PPLA2": 1810,
+    "PPLA3": 28,
+    "PPLH": 302,
+    "PPLF": 19,
+    "PPLA": 80,
+    "PPLW": 34,
+    "PPLL": 46,
+    "PPLA4": 2,
+    "PPLC": 1,
+    "PPLS": 164,
+    "PPLR": 2
+  },
+  "populated_place_count": 203266,
+  "populated_place_pop_zero_or_missing": 196864,
+  "mapped_records_population_1000plus": 4818,
+  "latitude_range_selected": [
+    41.42245,
+    73.50819
+  ],
+  "latitude_bands": {
+    "40–45°N": {
+      "class_P": 7130,
+      "positive_population": 720,
+      "population_1000plus": 634
+    },
+    "45–50°N": {
+      "class_P": 11310,
+      "positive_population": 520,
+      "population_1000plus": 473
+    },
+    "50–55°N": {
+      "class_P": 67409,
+      "positive_population": 1998,
+      "population_1000plus": 1516
+    },
+    "55–60°N": {
+      "class_P": 100434,
+      "positive_population": 2498,
+      "population_1000plus": 1739
+    },
+    "60–65°N": {
+      "class_P": 13859,
+      "positive_population": 495,
+      "population_1000plus": 346
+    },
+    "65–70°N": {
+      "class_P": 2675,
+      "positive_population": 160,
+      "population_1000plus": 103
+    },
+    "70–75°N": {
+      "class_P": 443,
+      "positive_population": 11,
+      "population_1000plus": 7
+    },
+    "75–80°N": {
+      "class_P": 6,
+      "positive_population": 0,
+      "population_1000plus": 0
+    }
+  },
+  "median_area_scale_selected": 2.966,
+  "maximum_area_scale_selected": {
+    "geonameid": "1507390",
+    "name": "Dikson",
+    "ascii_name": "Dikson",
+    "latitude": 73.50819,
+    "longitude": 80.52918,
+    "feature_code": "PPL",
+    "admin1_code": "91",
+    "population": 1113,
+    "mercator_area_scale": 12.409
+  },
+  "largest_5": [
+    {
+      "geonameid": "524901",
+      "name": "Moscow",
+      "ascii_name": "Moscow",
+      "latitude": 55.75204,
+      "longitude": 37.61781,
+      "feature_code": "PPLC",
+      "admin1_code": "48",
+      "population": 10381222,
+      "mercator_area_scale": 3.157
+    },
+    {
+      "geonameid": "498817",
+      "name": "Saint Petersburg",
+      "ascii_name": "Saint Petersburg",
+      "latitude": 59.93863,
+      "longitude": 30.31413,
+      "feature_code": "PPLA",
+      "admin1_code": "66",
+      "population": 5351935,
+      "mercator_area_scale": 3.985
+    },
+    {
+      "geonameid": "1496747",
+      "name": "Novosibirsk",
+      "ascii_name": "Novosibirsk",
+      "latitude": 55.02259,
+      "longitude": 82.93175,
+      "feature_code": "PPLA",
+      "admin1_code": "53",
+      "population": 1612833,
+      "mercator_area_scale": 3.043
+    },
+    {
+      "geonameid": "1486209",
+      "name": "Yekaterinburg",
+      "ascii_name": "Yekaterinburg",
+      "latitude": 56.85733,
+      "longitude": 60.61529,
+      "feature_code": "PPLA",
+      "admin1_code": "71",
+      "population": 1495066,
+      "mercator_area_scale": 3.346
+    },
+    {
+      "geonameid": "520555",
+      "name": "Nizhniy Novgorod",
+      "ascii_name": "Nizhniy Novgorod",
+      "latitude": 56.32867,
+      "longitude": 44.00205,
+      "feature_code": "PPLA",
+      "admin1_code": "51",
+      "population": 1259013,
+      "mercator_area_scale": 3.253
+    }
+  ]
+}
