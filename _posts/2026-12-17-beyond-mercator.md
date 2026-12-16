@@ -1,6 +1,6 @@
 ---
 title: "Beyond Mercator: Mapping Russia and the Politics of Geographic Representation"
-date: 2026-12-17
+date: 2026-12-17 00:00:00 +0400
 categories: [Assignments]
 tags: [GeoNames, cartography, spatial humanities, AI]
 ---
